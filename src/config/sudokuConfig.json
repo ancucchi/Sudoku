@@ -1,0 +1,41 @@
+{
+  "title": "SUDUKO",
+  "version": 1.0,
+  "versionStep": 0.1,
+  "releaseDate": "29 Novembre 2026",
+  "author": "Made by Ancucchi",
+  "githubLabel": "GITHUB",
+  "githubUrl": "https://github.com",
+  "description": "Completa la griglia 9×9 inserendo i numeri da 1 a 9 in modo che ogni riga, colonna e riquadro 3×3 contenga tutte le cifre senza ripetizioni. Fai clic con il tasto destro su qualsiasi casella vuota per aprire il tastierino rapido 3×3 e ricevere una verifica immediata della tua mossa.",
+  "difficulties": [
+    {
+      "id": "facile",
+      "label": "Facile",
+      "emptyCells": 32,
+      "summary": "49 indizi iniziali · Ideale per iniziare"
+    },
+    {
+      "id": "medio",
+      "label": "Medio",
+      "emptyCells": 44,
+      "summary": "37 indizi iniziali · Equilibrio classico"
+    },
+    {
+      "id": "difficile",
+      "label": "Difficile",
+      "emptyCells": 52,
+      "summary": "29 indizi iniziali · Ragionamento avanzato"
+    },
+    {
+      "id": "esperto",
+      "label": "Esperto",
+      "emptyCells": 58,
+      "summary": "23 indizi iniziali · Sfida per veterani"
+    }
+  ],
+  "customRange": {
+    "minEmptyCells": 15,
+    "maxEmptyCells": 60,
+    "defaultEmptyCells": 40
+  }
+}

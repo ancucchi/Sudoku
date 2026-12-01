@@ -1,0 +1,6 @@
+{
+  "name": "SUDUKO",
+  "description": "Generatore e gioco interattivo di Sudoku personalizzabile con diversi livelli di difficoltà, validazione immediata, popup 3x3 al tasto destro e cronologia partite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
