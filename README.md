@@ -1,4 +1,4 @@
-# SUDUKO — Versione 1.0
+# SUDUKO — Versione 1.1
 
 **SUDUKO** è un'applicazione web interattiva dedicata alla generazione e risoluzione di schemi Sudoku personalizzabili, progettata con un'interfaccia pulita, accessibile e orientata alla massima immediatezza d'uso.
 
